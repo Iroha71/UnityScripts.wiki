@@ -43,6 +43,7 @@
 - 敵に`vTriggerGenericAction`を追加
 - vTriggerGenericActionの設定
   - Animation: プレイヤーのモーション
+
   | Trigger | Event |
   |:--------|:------|
   | ![Trigger](https://github.com/Iroha71/UnityScripts/blob/master/images/Invector/%E3%83%95%E3%82%A3%E3%83%8B%E3%83%83%E3%82%B7%E3%83%A5%E3%83%A0%E3%83%BC%E3%83%96.TriggerGenericAction.png) | ![DoEvent](https://github.com/Iroha71/UnityScripts/blob/master/images/Invector/%E3%83%95%E3%82%A3%E3%83%8B%E3%83%83%E3%82%B7%E3%83%A5%E3%83%A0%E3%83%BC%E3%83%96.DoEvent.png) |
