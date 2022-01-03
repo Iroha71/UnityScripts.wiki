@@ -1,4 +1,3 @@
-# 基本
 ## キャラ作成
 - Invectorバー > Basic or Melee or Shooter > Create Controller
 - 表示されたウィンドウで**キャラプレハブ**、**アニメーター**、**カメラ**、**HUD**を選択
