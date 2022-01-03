@@ -20,5 +20,29 @@
   - ItemListは既存のをコピーしておく
   - Open Item ListからItemListウィンドウを開く > アイテムを作成・追加する
 
-## 役に立つUnity Event類
-- On Dead
+## 武器ホルダー
+- `Invector Components` > `Weapon Holder` > `〇〇Holder`をコピー
+- コピーしたものを任意の位置に移動させる
+- VWeaponHolderを編集
+  - EquipPointName: RightArm or LeftArm
+  - ItemID: 装備する装備のID
+  - HolderObject / WeaponObject: 鞘 / 武器
+
+## ラグドール
+- ラグドール対象を選択 
+- Invector > Basic > Ragdollでコンポーネントを追加
+- vThirdPersonController
+  - Healthタブ -> Death by: Death by ragdollに変更する
+
+## アイテム入手時について
+- アイテム入手時のメッセージを変更
+  - vItemManager: CollectItem内のメッセージを変更
+- 入手メソッドはCollectItem()
+
+## フィニッシュムーブ
+- 敵に`vTriggerGenericAction`を追加
+- vTriggerGenericActionの設定
+  - Animation: プレイヤーのモーション
+  | Trigger | Event |
+  |:--------|:------|
+  | ![Trigger](https://github.com/Iroha71/UnityScripts/blob/master/images/Invector/%E3%83%95%E3%82%A3%E3%83%8B%E3%83%83%E3%82%B7%E3%83%A5%E3%83%A0%E3%83%BC%E3%83%96.TriggerGenericAction.png) | ![DoEvent](https://github.com/Iroha71/UnityScripts/blob/master/images/Invector/%E3%83%95%E3%82%A3%E3%83%8B%E3%83%83%E3%82%B7%E3%83%A5%E3%83%A0%E3%83%BC%E3%83%96.DoEvent.png) |
