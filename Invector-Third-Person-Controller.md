@@ -29,9 +29,9 @@
 
 ## ラグドール
 - ラグドール対象を選択 
-- Invector > Basic > Ragdollでコンポーネントを追加
+- `Invector > Basic > Ragdoll`でコンポーネントを追加
 - vThirdPersonController
-  - Healthタブ -> Death by: Death by ragdollに変更する
+  - Healthタブ -> **Death by: Death by ragdoll**に変更する
 
 ## アイテム入手時について
 - アイテム入手時のメッセージを変更
